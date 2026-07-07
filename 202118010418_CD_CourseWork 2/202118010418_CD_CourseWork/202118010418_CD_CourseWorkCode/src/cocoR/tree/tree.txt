@@ -1,0 +1,11 @@
+ // Normal case
+ (China
+    (Beijing)
+    (Guangzhou
+       (shenzhen)
+       (Chengdu
+          ()
+          (Chongqing)
+       )
+    )
+ )
